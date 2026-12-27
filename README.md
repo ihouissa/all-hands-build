@@ -4,10 +4,10 @@
 
 <p align="center"><b>Open-source construction software, built together.</b></p>
 
-<p align="center">Five free apps for people who build things: on site, in the yard, in the van and in the office. They share one look, and each works alone.</p>
+<p align="center">Six free apps for people who build things and look after them: on site, in the yard, in the van and in the office. They share one look, and each works alone.</p>
 
 <p align="center">
-  <img alt="apps: 5" src="https://img.shields.io/badge/apps-5-18181b?style=flat-square">
+  <img alt="apps: 6" src="https://img.shields.io/badge/apps-6-18181b?style=flat-square">
   <img alt="status: in development" src="https://img.shields.io/badge/status-in%20development-18181b?style=flat-square">
   <img alt="licence: open source" src="https://img.shields.io/badge/licence-open%20source-18181b?style=flat-square">
   <img alt="price: free" src="https://img.shields.io/badge/price-free-18181b?style=flat-square">
@@ -19,12 +19,13 @@
   <a href="https://github.com/ihouissa/yardwright"><img src="docs/brand/yardwright.svg" width="52" height="52" alt="Yardwright"></a>&nbsp;
   <a href="https://github.com/ihouissa/vouch"><img src="docs/brand/vouch.svg" width="52" height="52" alt="Vouch"></a>&nbsp;
   <a href="https://github.com/ihouissa/sitehand"><img src="docs/brand/sitehand.svg" width="52" height="52" alt="Sitehand"></a>&nbsp;
+  <a href="https://github.com/ihouissa/goodrepair"><img src="docs/brand/goodrepair.svg" width="52" height="52" alt="Goodrepair"></a>&nbsp;
 </p>
 
 <p align="center"><a href="#the-apps">The apps</a> · <a href="#build-it-with-us">Build it with us</a> · <a href="#what-we-care-about">What we care about</a> · <a href="https://github.com/ihouissa/all-hands-build/discussions">Discussions</a></p>
 
 > [!NOTE]
-> **All hands means all hands.** Carpenters, painters, engineers, estimators, boatbuilders, translators, coders. You do not need to write code to help. [Come and say hello](https://github.com/ihouissa/all-hands-build/discussions).
+> **All hands means all hands.** Carpenters, painters, engineers, estimators, boatbuilders, property managers, translators, coders. You do not need to write code to help. [Come and say hello](https://github.com/ihouissa/all-hands-build/discussions).
 
 ## The apps
 
@@ -49,11 +50,15 @@
     <td width="46%" valign="top"><img src="docs/brand/sitehand.svg" width="48" height="48" alt=""><br><a href="https://github.com/ihouissa/sitehand"><b>Sitehand</b></a><br><b>Do the work. Let Sitehand hold the paper.</b><br><br>Walk through the job and record it. Turn it into a clear quote, run the work, and send the invoice. For any trade.<br><br><a href="https://github.com/ihouissa/sitehand#start-it">Start it</a> · <a href="https://github.com/ihouissa/sitehand/discussions">Discussions</a></td>
     <td width="54%" valign="top"><a href="https://github.com/ihouissa/sitehand"><img src="docs/pictures/sitehand.png" alt="Sitehand: a picture of the app"></a></td>
   </tr>
+  <tr>
+    <td width="46%" valign="top"><img src="docs/brand/goodrepair.svg" width="48" height="48" alt=""><br><a href="https://github.com/ihouissa/goodrepair"><b>Goodrepair</b></a><br><b>Every room, its condition and its history, in one place.</b><br><br>For property managers and landlords: inspections, repairs, rent and owners. Made first for rental homes in New Zealand.<br><br><a href="https://github.com/ihouissa/goodrepair#start-it">Start it</a> · <a href="https://github.com/ihouissa/goodrepair/discussions">Discussions</a></td>
+    <td width="54%" valign="top"><a href="https://github.com/ihouissa/goodrepair"><img src="docs/pictures/goodrepair.png" alt="Goodrepair: a picture of the app"></a></td>
+  </tr>
 </table>
 
 Everything in the pictures is made up: people, companies, places and prices.
 
-**Status:** all five are in development. You can start each one with sample data and try it. Each page says honestly what works and what does not yet.
+**Status:** all six are in development. You can start each one with sample data and try it. Each page says honestly what works and what does not yet.
 
 ## Build it with us
 
